@@ -1,0 +1,83 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: rgb(64, 12, 133);
+    height: 100vh;
+    
+}
+
+main{
+    background-color: white;
+    border: 1px solid rgb(64, 12, 133);
+    padding: 20px;
+    border-radius: 2px;
+}
+
+#nelkul{
+    font-size: 12px;
+    color: rgb(70, 9, 94);
+}
+
+h1{
+    text-align: center;
+}
+
+p {
+    font-size: 20px;
+    color: rgb(64, 12, 133);
+}
+
+.kapcs{
+    color: rgb(64, 12, 133);
+    margin: 20px;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+input, textarea{
+    width: 100%;
+    margin-top: 5px;
+}
+
+#uzenet{
+    height: 50px;
+}
+
+#gomb {
+    background-color: rgb(64, 12, 133);
+    color: white;
+    width: 60px;
+    height: 30px;
+    border: none;
+    margin: auto;
+    padding: 2px;
+}
+
+#nincs{
+    border: none;
+    color: rgb(64, 12, 133);
+}
+
+form{
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: auto;
+    align-items: center;
+    gap: 10px;
+}
+
+#elfelejt{
+    font-size: 10px;
+    color: rgb(70, 9, 94);
+}
+
+#bejel{
+    text-align: left;
+    color: rgb(64, 12, 133);
+}

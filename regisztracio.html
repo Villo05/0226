@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapcsolatfelvétel</title>
+    <link rel="stylesheet" href="stilus2.css">
+</head>
+<body>
+    <main>
+        <h1 id="bejel">Bejelentkezés</h1>
+        <form method="post" action="feldolgoz.php">
+        
+                <div class="belepes">
+                    <label for="kartya">Kártyaszám</label>
+                    <input type="text" id="kartya" name="id" required pattern="[0-9]{16,}">
+                    <p id="nelkul">Kérjük, kártyaszámát szóközök nélkül adja meg.</p>
+                </div>
+                
+                <div class="belepes">
+                    <label for="jelszo">Jelszó</label>
+                    <input type="text" id="jelszo" name="id" required>
+                    <p id="elfelejt">Elfeljetette a jelszavát?</p>
+                </div>
+                
+                <input type="submit" id="gomb" value="Belépés">
+                <input type="submit" id="nincs" value="Még nincs fiókom, regisztrálok">
+        
+        </form>
+    </main>
+</body>
+</html>
