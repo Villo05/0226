@@ -6,6 +6,7 @@ body{
     background-color: rgb(64, 12, 133);
     height: 100vh;
     
+    
 }
 
 main{
@@ -21,7 +22,8 @@ main{
 }
 
 h1{
-    text-align: center;
+    text-align: left;
+    color: #490a6d;
 }
 
 p {
@@ -31,7 +33,7 @@ p {
 
 .kapcs{
     color: rgb(64, 12, 133);
-    margin: 20px;
+    margin: 5px;
     display: flex;
     flex-wrap: wrap;
 
@@ -49,7 +51,7 @@ input, textarea{
 #gomb {
     background-color: rgb(64, 12, 133);
     color: white;
-    width: 60px;
+    width: 100%;
     height: 30px;
     border: none;
     margin: auto;
@@ -57,8 +59,12 @@ input, textarea{
 }
 
 #nincs{
-    border: none;
     color: rgb(64, 12, 133);
+    width: 100%;
+    height: 30px;
+    border: none;
+    margin: auto;
+    padding: 2px;
 }
 
 form{
@@ -67,9 +73,28 @@ form{
     margin: 0 auto;
     display: grid;
     grid-template-columns: 1fr;
-    margin: auto;
     align-items: center;
-    gap: 10px;
+    gap: 20px;
+    
+}
+
+#kontener {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
+
+#kontener::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 3px;
+  background-color: #490a6d;
 }
 
 #elfelejt{
@@ -77,7 +102,47 @@ form{
     color: rgb(70, 9, 94);
 }
 
-#bejel{
-    text-align: left;
-    color: rgb(64, 12, 133);
+.belepes, .regisztracio{
+    position: relative;
+    width: 100%;
+}
+
+.belepes, .regisztracio input{
+    width: 100%;
+    padding: 2px 15px 15px 2px; 
+    box-sizing: border-box;
+}
+
+.eye {
+  position: absolute;
+  right: 15px;
+  top: 58%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  user-select: none;
+}
+
+#eye2 {
+  position: absolute;
+  right: 15px;
+  top: 38%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  user-select: none;
+}
+
+#lila{
+    background-color: #a66ac86f;
+    padding: 15px;
+    font-size: 14px;
+}
+
+.csillag{
+    color: red;
+    margin-left: 5px;
+}
+
+#kotelezo{
+    font-size: 12px;
+    color: rgb(70, 9, 94);
 }
